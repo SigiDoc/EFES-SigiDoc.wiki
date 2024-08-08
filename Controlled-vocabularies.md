@@ -41,7 +41,8 @@
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
 | Seal                               | Siegel                               | Sigillo                            | Sceau                                 | Печат                               | Μολυβδόβουλλο                                          |
 | Weight                             | Gewicht                              | Peso                               | Poids                                 | Тежест                              | Βάρος (γρ.)                                            |
-| Bread stamp                        | Brotstempel                          | Stampo per pane                    | Moule à pain                          | Печат за хляб                       | Σφραγίδα άρτου                                         |
+| Bread stamp                        | Brotstempel                          | Stampo per pane                    | Moule à pain                          | Печат за хляб                       | Σφραγίδα άρτου
+| Token                               | Tessera                               | Gettone                            | Jeton                                 | xx | xx|
 
 ### Medium
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
@@ -59,6 +60,7 @@
 | Silver                             | Silber                               | Argento                            | Argent                                | Сребро                              | Άργυρος                                                |
 | Wax                                | Wachs                                | Cera                               | Cire                                  | Восък                               | Κερί                                                   |
 | Clay                               | Ton                                  | Argilla                            | Argile                                | Глина                               | Πηλός                                                  |
+| Brass                               | Messing                                 | Ottone                             | Laiton                                 | Латунь                               | Ορείχαλκος
 
 ### Execution
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
