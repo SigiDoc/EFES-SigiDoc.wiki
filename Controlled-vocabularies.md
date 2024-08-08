@@ -97,21 +97,6 @@ The elements from the following controlled vocabulary should be used in:
 | Private seals                      | Privat                               | Privata                            | Privée                                | Личен                               | Μολυβδόβουλλα ιδιωτών                                  |
 | Undetermined                       | Unbestimmt                           | Indeterminato                      | Indéterminé                           | Неопределен                         | Απροσδιόριστα                                          |
 
-## Language(s)
-The elements from the following controlled vocabulary should be used in: 
-
-| ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
-| ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
-| Greek                              | Griechisch                           | Greco bizantino                    | Grec byzantin                         | Гръцки                              | Μεσαιωνική ελληνική γλώσσα                             |
-| Latin                              | Latein                               | Latino                             | Latin                                 | Латински                            | Λατινικά                                               |
-| Greek and Latin                    | Griechisch und Latein                | Greco bizantino e latino           | Grec byzantin et latin                | Гръцки и латински                   | Μεσαιωνικά ελληνικά και λατινικά                       |
-| Greek in Latin script              | Griechisch in lateinischer Schrift   | Greco bizantino in alfabeto latino | Grec byzantin en alphabet latin       | Гръцки на латиница                  | Μεσαιωνικά ελληνικά σε λατινική γραφή                  |
-| Greek and Arab                     | Griechisch und Arabisch              | Greco bizantino e arabo            | Grec byzantin et arabe                | Гръцки и арабски                    | Μεσαιωνικά ελληνικά και αραβικά                        |
-| Greek and Armenian                 | Griechisch und Armenisch             | Greco bizantino e armeno           | Grec byzantin et arménien             | Гръцки и арменски                   | Μεσαιωνικά ελληνικά και αρμενικά                       |
-| Greek and Syriac                   | Griechisch und Syrisch               | Greco bizantino e siriaco          | Grec byzantin et syriaque             | Гръцки и сирийски                   | Μεσαιωνικά ελληνικά και συριακά                        |
-| Greek and Georgian                 | Griechisch und Georgisch             | Greco bizantino e georgiano        | Grec byzantin et géorgien             | Гръцки и грузински                  | Μεσαιωνικά ελληνικά και γεωργιανά                      |
-| Unidentified                       | Nicht identifiziert                  | Non identificata                   | Non identifiée                        | Неопределен                         | Δεν έχει προσδιοριστεί                                 |
-
 ## Layout - not visualised, for indexing only
 The elements from the following controlled vocabulary should be used in: 
 
