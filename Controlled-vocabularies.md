@@ -54,7 +54,7 @@ The elements from the following controlled vocabulary should be used in:
 The elements from the following controlled vocabulary should be used in: 
 
 > `<rs type="execution">`
-> `**<seg xml:lang="en">Struck</seg>**`
+> **`<seg xml:lang="en">Struck</seg>`**
 > `</rs>`
 
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
@@ -68,7 +68,7 @@ The elements from the following controlled vocabulary should be used in:
 The elements from the following controlled vocabulary should be used in: 
 
 > `<rs type="shape">`
-> `**<seg xml:lang="en">Round</seg>**`
+> **`<seg xml:lang="en">Round</seg>`**
 > `</rs>`
 
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
