@@ -1,4 +1,11 @@
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/) 
+
+## Controlled vocabularies in SigiDoc editions
+
+Controlled vocabularies are essential tools designed to ensure **consistency** and **accuracy** in the manual entry of sigillographic data in SigiDoc editions. By providing standardized terms and classifications, these vocabularies help maintain uniformity across different editions and entries, reducing errors and improving the overall quality of the data recorded in the SigiDoc ecosystem. This structured approach facilitates effective data management and enhances the reliability of the information.
+
 ### Seal's category
+
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
 | Imperial                           | Kaiserlich                           | Imperiale                          | Impériale                             | Императорски                        | Μολυβδόβουλλα αυτοκρατόρων                             |
