@@ -38,22 +38,6 @@ The elements from the following controlled vocabulary should be used in:
 | Greek and Georgian                 | Griechisch und Georgisch             | Greco bizantino e georgiano        | Grec byzantin et géorgien             | Гръцки и грузински                  | Μεσαιωνικά ελληνικά και γεωργιανά                      |
 | Unidentified                       | Nicht identifiziert                  | Non identificata                   | Non identifiée                        | Неопределен                         | Δεν έχει προσδιοριστεί                                 |
 
-## Issuerʼs milieu
-The elements from the following controlled vocabulary should be used in: 
-
-| ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
-| ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
-| Imperial                           | Kaiserlich                           | Imperiale                          | Impérial                              | Императорска (сфера на дейност)     | Αυτοκρατορικό (πεδίο δραστηριοποίησης)                 |
-| Civil                              | Zivil                                | Civile                             | Civil                                 | Цивилна (сфера на дейност)          | Κρατικό (πεδίο δραστηριοποίησης)                       |
-| Military                           | Militär                              | Militare                           | Militaire                             | Военна (сфера на дейност)           | Στρατιωτικό (πεδίο δραστηριοποίησης)                   |
-| Aristocracy                        |                                      | Aristocrazia                       | Aristocratie                          | Аристокрация (сфера на дейност)     | Αριστοκρατικό (πεδίο δραστηριοποίησης)                 |
-| Secular Church                     |                                      | Chiesa secolare                    | Église séculière                      | Църковна светска (сфера на дейност) | Κοσμική Εκκλησία (πεδίο δραστηριοποίησης)              |
-| Monastic                           |                                      | Monastico                          | Monastique                            | Монашеска (сфера на дейност)        | Μοναστικό (πεδίο δραστηριοποίησης)                     |
-| Civic                              |                                      | Civico                             | Civique                               | Градска управа (сфера на дейност)   | πολιτειακών θεσμών (πεδίο δραστηριοποίησης)            |
-| Private                            |                                      | Privato                            | Privé                                 | Частна (сфера на дейност)           | Ιδιωτικό                                               |
-| Corporate                          | Korporativ                           | Istituzionale                      | Personne morale                       | Институционална (сфера на дейност)  | Ιδρυματικό?                                            |
-| Undetermined                       |                                      | Indeterminato                      | Indéterminé                           | Неопределена                        | Απροσδιόριστο                                          |
-
 ## Object type
 The elements from the following controlled vocabulary should be used in: 
 
