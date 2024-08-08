@@ -5,6 +5,13 @@
 Controlled vocabularies are essential tools designed to ensure **consistency** and **accuracy** in the manual entry of sigillographic data in SigiDoc editions. By providing standardized terms and classifications, these vocabularies help maintain uniformity across different editions and entries, reducing errors and improving the overall quality of the data recorded in the SigiDoc ecosystem. This structured approach facilitates effective data management and enhances the reliability of the information.
 
 ## Seal's category
+The elements from the following controlled vocabulary should be used in: 
+
+> `<msContents>`
+>   `<summary n="whole">`
+>     **`<seg xml:lang="en">Private seals</seg>`**
+>   `</summary>`
+> `</msContents>`
 
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
@@ -17,6 +24,8 @@ Controlled vocabularies are essential tools designed to ensure **consistency** a
 | Undetermined                       | Unbestimmt                           | Indeterminato                      | Indéterminé                           | Неопределен                         | Απροσδιόριστα                                          |
 
 ## Language(s)
+The elements from the following controlled vocabulary should be used in: 
+
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
 | Greek                              | Griechisch                           | Greco bizantino                    | Grec byzantin                         | Гръцки                              | Μεσαιωνική ελληνική γλώσσα                             |
@@ -30,6 +39,8 @@ Controlled vocabularies are essential tools designed to ensure **consistency** a
 | Unidentified                       | Nicht identifiziert                  | Non identificata                   | Non identifiée                        | Неопределен                         | Δεν έχει προσδιοριστεί                                 |
 
 ## Issuerʼs milieu
+The elements from the following controlled vocabulary should be used in: 
+
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
 | Imperial                           | Kaiserlich                           | Imperiale                          | Impérial                              | Императорска (сфера на дейност)     | Αυτοκρατορικό (πεδίο δραστηριοποίησης)                 |
@@ -44,6 +55,14 @@ Controlled vocabularies are essential tools designed to ensure **consistency** a
 | Undetermined                       |                                      | Indeterminato                      | Indéterminé                           | Неопределена                        | Απροσδιόριστο                                          |
 
 ## Object type
+The elements from the following controlled vocabulary should be used in: 
+
+> `<objectType>`
+> `<term>`
+> **`<seg xml:lang="en">Seal</seg>`**
+> `</term>`
+> `</objectType>`
+
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
 | Seal                               | Siegel                               | Sigillo                            | Sceau                                 | Печат                               | Μολυβδόβουλλο                                          |
@@ -52,6 +71,12 @@ Controlled vocabularies are essential tools designed to ensure **consistency** a
 | Token                               | Tessera                               | Gettone                            | Jeton                                 | xx | xx|
 
 ## Medium
+The elements from the following controlled vocabulary should be used in: 
+
+> `<objectType>`
+>**`<interp type="workType" xml:lang="en">Original impression</interp>`**
+> `</objectType>`
+
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
 | Original impression                | Origineller Siegelabdruck            | Impronta originale                 | Empreinte originale                   | Оригинален отпечатък                | Αρχική αποτύπωση                                       |
@@ -60,6 +85,12 @@ Controlled vocabularies are essential tools designed to ensure **consistency** a
 | Verbal description                 | Wortbeschreibung                     | Descrizione                        | Description                           | Описание                            | Περιγραφή                                              |
 
 ## Material
+The elements from the following controlled vocabulary should be used in: 
+
+> `<material>`
+> `**<seg xml:lang="en">Lead</seg>**`
+> `</material>`
+
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
 | Lead                               | Blei                                 | Piombo                             | Plomb                                 | Олово                               | Μόλυβδος                                               |
@@ -70,6 +101,12 @@ Controlled vocabularies are essential tools designed to ensure **consistency** a
 | Brass                               | Messing                                 | Ottone                             | Laiton                                 | Латунь                               | Ορείχαλκος
 
 ## Execution
+The elements from the following controlled vocabulary should be used in: 
+
+> `<rs type="execution">`
+> `**<seg xml:lang="en">Struck</seg>**`
+> `</rs>`
+
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |                              
 | Struck                             |                                      | Battuto                            | Frappé                                | Отсечен                             | Παιστό                                                 |
@@ -78,6 +115,12 @@ Controlled vocabularies are essential tools designed to ensure **consistency** a
 | Moulded                            |                                      | Calco                              | Moulé                                 | Нзработен в калъп                   | Με μήτρα                                               |
 
 ## Shape
+The elements from the following controlled vocabulary should be used in: 
+
+> `<rs type="shape">`
+> `**<seg xml:lang="en">Round</seg>**`
+> `</rs>`
+
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
 | Round                              | Rund                                 | Rotonda                            | Ronde                                 | Кръгъл                              | Σφαιρικό                                               |
@@ -85,27 +128,15 @@ Controlled vocabularies are essential tools designed to ensure **consistency** a
 | Polygon                            | Polygonal                            | Poligonale                         | Polygonale                            | Многоъгълен                         | Πολύγωνο                                               |
 | Oval                               | Oval                                 | Ovale                              | Ovale                                 | Овален                              | Ωοειδές                                                |
 
-## Dating criteria
-| ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
-| ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
-| Epigraphy                          | Epigraphik                           | Epigrafia                          | Épigraphie                            | Епиграфика                          | Επιγραφική                                             |
-| Onomastics                         | Onomastik                            | Onomastica                         | Onomastique                           | Ономастика                          | Ονοματολογία                                           |
-| Prosopography                      | Prosopographie                       | Prosopografia                      | Prosopographie                        | Просопография                       | Προσωπογραφία                                          |
-| Reign                              | Kaiserzeit                           | Regno                              | Règne                                 | Управление                          | Βασιλεία                                               |
-| Titulature                         | Titulatur                            | Titolatura                         | Titulature                            | Титулатура                          | Τίτλος- αξίωμα                                         |
-| Internal date                      | Internes Datum                       | Data interna                       | Date explicite                        | Датировка, указана в печата         | Ημερομηνία, αναγραφή στο μολυβδόβουλλο                 |
-| Historical context                 | Historischer Zusammenhang            | Contesto storico                   | Contexte historique                   | Исторически контекст                | Ιστορικό πλαίσιο                                       |
-| Archaeological context             | Archäologischer Zusammenhang         | Contesto archeologico              | Contexte archéologique                | Археологически контекст             | Αρχαιολογικό πλαίσιο                                   |
-| Terminology                        | Wortschatz                           | Lessico                            | Terminologie                          | Терминология                        | Ορολογία                                               |
-| Iconography                        | Ikonographie                         | Iconografia                        | Iconographie                          | Иконография                         | Εικονογραφία                                           |
-| Parallel                           | Parallelstück                        | Parallelo                          | Parallèle                             | Паралел                             | Παράλληλο παράδειγμα                                   |
-| Related seal                       |                                      | Sigillo correlato                  |                                       | Свързан печат                       | Συσχετιζόμενο μολυβδόβουλλο                            |
-| Coinage                            |                                      | Monete                             | Monnaies                              | Монетосечене                        | Νομισματική                                            |
-| Overstrike                         |                                      |                                    | Surfrappe                             | Горен отпечатък                     | Επικοπή                                                |
-| Understrike                        |                                      |                                    | Sous frappe                           | Долен отпечатък                     | Πρώτη κοπή                                             |
-| Iconography                        | Ikonographie                         | Iconografia                        | Iconographie                          | Иконография                         | Εικονογραφία                                           |
-
 ## Layout - not visualised, for indexing only
+The elements from the following controlled vocabulary should be used in: 
+
+> `<layoutDesc>`
+> `<layout n="r">` _or _`<layout n="r">`
+> `**<p xml:lang="en">Iconography, linear legend of 4 lines.</p>**`
+> `</layout>`
+> `</layoutDesc>`
+
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
 | Linear legend of **NUMBER** lines      | Lineare Legende auf **ZAHL** Zeilen      | Legenda lineare su **NUMERO** righe    | Légende linéaire sur **NUMERO** lignes    | Линеен надпис в **БРОЙ** редове         | Οριζόντια επιγραφή **ΑΡΙΘΜΟ** στίχων                     |
@@ -122,6 +153,12 @@ Controlled vocabularies are essential tools designed to ensure **consistency** a
 | Undetermined                       | Unbestimmt                           | Indeterminato                      | Indéterminé                           | Неопределен                         | Απροσδιόριστο                                          |
 
 ## Edition type - Not visualised, for indexing only
+The elements from the following controlled vocabulary should be used in: 
+
+> `<edition>`
+> `**<seg xml:lang="en">Digital enhancement</seg>**`
+> `</edition>`
+
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
 | Born digital                       | Born digital                         | Nativa digitale                    | Digitale originelle                   | Born digital                        | Born digital                                           |
