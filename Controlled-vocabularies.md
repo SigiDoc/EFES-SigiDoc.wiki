@@ -38,7 +38,7 @@ The elements from the following controlled vocabulary should be used in:
 The elements from the following controlled vocabulary should be used in: 
 
 > `<material>`
-> `**<seg xml:lang="en">Lead</seg>**`
+> **`<seg xml:lang="en">Lead</seg>`**
 > `</material>`
 
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
