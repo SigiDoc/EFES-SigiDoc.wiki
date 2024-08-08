@@ -1,10 +1,10 @@
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/) 
 
-## Controlled vocabularies in SigiDoc editions
+# Controlled vocabularies in SigiDoc editions
 
 Controlled vocabularies are essential tools designed to ensure **consistency** and **accuracy** in the manual entry of sigillographic data in SigiDoc editions. By providing standardized terms and classifications, these vocabularies help maintain uniformity across different editions and entries, reducing errors and improving the overall quality of the data recorded in the SigiDoc ecosystem. This structured approach facilitates effective data management and enhances the reliability of the information.
 
-### Seal's category
+## Seal's category
 
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
@@ -16,7 +16,7 @@ Controlled vocabularies are essential tools designed to ensure **consistency** a
 | Private seals                      | Privat                               | Privata                            | Privée                                | Личен                               | Μολυβδόβουλλα ιδιωτών                                  |
 | Undetermined                       | Unbestimmt                           | Indeterminato                      | Indéterminé                           | Неопределен                         | Απροσδιόριστα                                          |
 
-### Language(s)
+## Language(s)
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
 | Greek                              | Griechisch                           | Greco bizantino                    | Grec byzantin                         | Гръцки                              | Μεσαιωνική ελληνική γλώσσα                             |
@@ -29,7 +29,7 @@ Controlled vocabularies are essential tools designed to ensure **consistency** a
 | Greek and Georgian                 | Griechisch und Georgisch             | Greco bizantino e georgiano        | Grec byzantin et géorgien             | Гръцки и грузински                  | Μεσαιωνικά ελληνικά και γεωργιανά                      |
 | Unidentified                       | Nicht identifiziert                  | Non identificata                   | Non identifiée                        | Неопределен                         | Δεν έχει προσδιοριστεί                                 |
 
-### Issuerʼs milieu
+## Issuerʼs milieu
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
 | Imperial                           | Kaiserlich                           | Imperiale                          | Impérial                              | Императорска (сфера на дейност)     | Αυτοκρατορικό (πεδίο δραστηριοποίησης)                 |
@@ -43,7 +43,7 @@ Controlled vocabularies are essential tools designed to ensure **consistency** a
 | Corporate                          | Korporativ                           | Istituzionale                      | Personne morale                       | Институционална (сфера на дейност)  | Ιδρυματικό?                                            |
 | Undetermined                       |                                      | Indeterminato                      | Indéterminé                           | Неопределена                        | Απροσδιόριστο                                          |
 
-### Object type
+## Object type
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
 | Seal                               | Siegel                               | Sigillo                            | Sceau                                 | Печат                               | Μολυβδόβουλλο                                          |
@@ -51,7 +51,7 @@ Controlled vocabularies are essential tools designed to ensure **consistency** a
 | Bread stamp                        | Brotstempel                          | Stampo per pane                    | Moule à pain                          | Печат за хляб                       | Σφραγίδα άρτου
 | Token                               | Tessera                               | Gettone                            | Jeton                                 | xx | xx|
 
-### Medium
+## Medium
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
 | Original impression                | Origineller Siegelabdruck            | Impronta originale                 | Empreinte originale                   | Оригинален отпечатък                | Αρχική αποτύπωση                                       |
@@ -59,7 +59,7 @@ Controlled vocabularies are essential tools designed to ensure **consistency** a
 | Bidimensional representation       | Zweidimensionale Darstellung         | Rappresentazione bidimensionale    | Représentation bidimensionnelle       | Двуизмерно изображение              | Δισδιάστατη αναπαράσταση                               |
 | Verbal description                 | Wortbeschreibung                     | Descrizione                        | Description                           | Описание                            | Περιγραφή                                              |
 
-### Material
+## Material
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
 | Lead                               | Blei                                 | Piombo                             | Plomb                                 | Олово                               | Μόλυβδος                                               |
@@ -69,7 +69,7 @@ Controlled vocabularies are essential tools designed to ensure **consistency** a
 | Clay                               | Ton                                  | Argilla                            | Argile                                | Глина                               | Πηλός                                                  |
 | Brass                               | Messing                                 | Ottone                             | Laiton                                 | Латунь                               | Ορείχαλκος
 
-### Execution
+## Execution
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |                              
 | Struck                             |                                      | Battuto                            | Frappé                                | Отсечен                             | Παιστό                                                 |
@@ -77,7 +77,7 @@ Controlled vocabularies are essential tools designed to ensure **consistency** a
 | Printed                            |                                      | Stampato                           | Imprimé                               | Отпечатан                           | Αποτυπωμένο                                            |
 | Moulded                            |                                      | Calco                              | Moulé                                 | Нзработен в калъп                   | Με μήτρα                                               |
 
-### Shape
+## Shape
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
 | Round                              | Rund                                 | Rotonda                            | Ronde                                 | Кръгъл                              | Σφαιρικό                                               |
@@ -85,7 +85,7 @@ Controlled vocabularies are essential tools designed to ensure **consistency** a
 | Polygon                            | Polygonal                            | Poligonale                         | Polygonale                            | Многоъгълен                         | Πολύγωνο                                               |
 | Oval                               | Oval                                 | Ovale                              | Ovale                                 | Овален                              | Ωοειδές                                                |
 
-### Dating criteria
+## Dating criteria
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
 | Epigraphy                          | Epigraphik                           | Epigrafia                          | Épigraphie                            | Епиграфика                          | Επιγραφική                                             |
@@ -105,7 +105,7 @@ Controlled vocabularies are essential tools designed to ensure **consistency** a
 | Understrike                        |                                      |                                    | Sous frappe                           | Долен отпечатък                     | Πρώτη κοπή                                             |
 | Iconography                        | Ikonographie                         | Iconografia                        | Iconographie                          | Иконография                         | Εικονογραφία                                           |
 
-### Layout - not visualised, for indexing only
+## Layout - not visualised, for indexing only
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
 | Linear legend of **NUMBER** lines      | Lineare Legende auf **ZAHL** Zeilen      | Legenda lineare su **NUMERO** righe    | Légende linéaire sur **NUMERO** lignes    | Линеен надпис в **БРОЙ** редове         | Οριζόντια επιγραφή **ΑΡΙΘΜΟ** στίχων                     |
@@ -120,7 +120,8 @@ Controlled vocabularies are essential tools designed to ensure **consistency** a
 | Understrike                        |                                      |                                    | Sous frappe                           | Долен отпечатък                     | Πρώτη κοπή                                             |
 | Iconography and monogram           | Ikonographie und Monogramm           | Iconografia e monogramma           | Iconographie et monogramme            | Иконография и монограм              | Εικονογραφία και μονογράφημα                           |
 | Undetermined                       | Unbestimmt                           | Indeterminato                      | Indéterminé                           | Неопределен                         | Απροσδιόριστο                                          |
-### Edition type - Not visualised, for indexing only
+
+## Edition type - Not visualised, for indexing only
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
 | Born digital                       | Born digital                         | Nativa digitale                    | Digitale originelle                   | Born digital                        | Born digital                                           |
