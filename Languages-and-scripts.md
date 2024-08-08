@@ -2,8 +2,9 @@
 
 In the following table, you will find the **values** that will be used for the `xml:lang` attribute within the `<div type="textpart">` elements of the **SigiDoc editions**. These values are the standard language subtags from the **IANA Language Subtag Registry**. You can find more details and the complete registry [here](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry).
 
-The table below maps the relevant terms to their corresponding IANA language subtags:
+## IANA language and script subtags
 
+The table below maps the relevant terms to their corresponding IANA language subtags:
 
 | Term                    | Language Subtag      |
 |-------------------------|----------------------|
