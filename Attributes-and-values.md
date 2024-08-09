@@ -170,7 +170,7 @@ The following values belong to the `@subtype` attribute, which is a mandatory at
 
 ### Example
 
-```
+``` xml
 <div type="bibliography" subtype="discussion">
   <p>
     <bibl>
