@@ -4,7 +4,7 @@ Below are the **values of the attributes** as defined in the **SigiDoc schema**.
 
 ## Dating criteria
 
-The following values belong to the `@evidence` attribute, which is a mandatory attribute of the `origDate` element. Multiple values are allowed.
+The following values belong to the `@evidence` attribute, which is a mandatory attribute of the `origDate` element. Multiple values are allowed. The purpose of these values is to explain, in a machine-actionable way, the criteria by which a seal has been dated.
 
 ### Example 1
 `<origDate type="analysis" when="1192" evidence="epigraphy historical-context" cert="high" resp="#MCP">`
@@ -39,10 +39,10 @@ The following values belong to the `@evidence` attribute, which is a mandatory a
 
 ## Condition
 
-The following values belong to the `@rend` attribute, which is a mandatory attribute of the `condition` element. Multiple values are allowed.
+The following values belong to the `@rend` attribute, which is a mandatory attribute of the `condition` element. Multiple values are allowed. The purpose of these values is to explain, in a machine-actionable way, the state of preservation of the seal, which can be described with more detailed and multilingual prose in the following `<p>` element.
 
-### Example 1
-`<condition rend="well-preserved well-struck chipped">`
+### Example
+**`<condition rend="well-preserved well-struck chipped">`**
 `<p xml:lang="en">The seal is well preserved and well struck; slightly chipped at the channel opening.</p>`
 `<p xml:lang="fr">Le sceau est bien conservé et bien frappé; légèrement légèrement échancré aux orifices du canal.</p>`
 `</condition>`
@@ -65,29 +65,95 @@ The following values belong to the `@rend` attribute, which is a mandatory attri
 | torn-channel                       | Channel is torn.                                                                               |
 | chipped                            | Seal is chipped.                                                                               |
 
-## Inscription layout
+## Textpart
+
+The following values belong to the `@subtype` attribute, which is a mandatory attribute of the `div type="textpart"` element. This element is a child of both `<div type="edition" subtype="editorial">` and `<div type="edition" subtype="diplomatic">`. Only one value is allowed. Therefore, if a seal has, for example, an iconography with a label in a column (`@subtype="label"`) and a circular legend (`@subtype="face"`), the entire `div type="textpart"` element must be repeated. The purpose of these values is to explain, in a machine-actionable way, the form and position of the text on the seal. This attribute is closely linked to the `@rend` attribute, which describes the text layout. See [Inscription layout](#inscription-layout).
+
+
+### Example
+
+`<div type="edition" subtype="editorial" xml:space="preserve"> `
+`<div type="textpart"`**`subtype="label"`**` n="obv" rend="columns" xml:lang="grc">`
+`<ab>`
+`<cb n="a"/>Ὁ ἅγιος `
+`<cb n="b"/>Νικόλαος`
+`</ab>`
+`</div>`
+`<div type="textpart"`**`subtype="face"`**`n="obv" rend="circular" xml:lang="grc">`
+`<ab>`
+`<lb n="1"/>`
+`...`
+`</ab>`
 
 | Values                      | Description                                                                                   |
 |------------------------------------|-----------------------------------------------------------------------------------------------|
-| linear                             | Inscription is in lines.                                                                       |
-| circular                           | Inscription is circular.                                                                       |
-| columns                            | Inscription is in columns.                                                                     |
-| monogram                           | Inscription is a monogram.                                                                     |
+| label                              | Text part consists of a label (e.g., ὁ ἅγιος Γεώργιος, ἡ Μαχαιρωθεῖσα etc.). Only possible `@rend` value is `columns`.                    |
+| sigla                              | Text part consists of a sigla (e.g., Μήτηρ Θεοῡ). Only possible `@rend` value is `columns`.                                               |
+| face                               | Text part consists of a legend. Possible `@rend` values are `linear`, `circular`, `monogram-block`, `monogram-cross`, `monogram-other`, `undetermined`.                                                                                              |
 
-## Matrix 
+## Inscription layout
+
+The following values belong to the `@rend` attribute, which is a mandatory attribute of the `div type="textpart"` element. This element is a child of both `<div type="edition" subtype="editorial">` and `<div type="edition" subtype="diplomatic">`. Only one value is allowed. Therefore, if a seal has, for example, an iconography with a label in a column (`@rend="columns"`) and a circular legend (`@rend="circular"`), the entire `div type="textpart"` element must be repeated. The purpose of these values is to explain, in a machine-actionable way, the layout of the text on the seal. This attribute is closely linked to the `@subtype` attribute, which describes form and position of the text. See also [Textpart](#textpart).
+
+### Example
+
+`<div type="edition" subtype="editorial" xml:space="preserve"> `
+`<div type="textpart" subtype="label" n="obv"`**`rend="columns"`**`xml:lang="grc">`
+`<ab>`
+`<cb n="a"/>Ὁ ἅγιος `
+`<cb n="b"/>Νικόλαος`
+`</ab>`
+`</div>`
+`<div type="textpart" subtype="face" n="obv"`**`rend="circular"`**`xml:lang="grc">`
+`<ab>`
+`<lb n="1"/>`
+`...`
+`</ab>`
+
+| Values                      | Description                                                                                   |
+|------------------------------------|-----------------------------------------------------------------------------------------------|
+| linear                             | Inscription is in lines. Only possible `@subtype` value is `face`.                                                                       |
+| circular                           | Inscription is circular. Only possible `@subtype` value is `face`.                                                                       |
+| columns                            | Inscription is in columns. Possible `@subtype` values are `label` and `sigla`.                                                                     |
+| monogram-block                           | Inscription is a block monogram. Only possible `@subtype` value is `face`.                                                                     |
+| monogram-cross| Inscription is a cruciform monogram. Only possible `@subtype` value is `face`.                                                                     |
+| monogram-other | Inscription is a monogram, but neither a cruciform nor a block monogram. Only possible `@subtype` value is `face`.                                                                    |
+| undetermined | An inscription is there, but it cannot be discerned what kind. Possible `@subtype` values are `label`, `sigla`, and `face`.                                                                      |
+
+## Matrix
+
+The following values belong to the `@subtype` attribute, which is a mandatory attribute of the `<rs type="matrix">` element. This element is a child of  `<layout n="whole">`, referring to the matrix of the whole seal, and can be child of `<layout n="r">` and `<layout n="v">` in the case of assembled boulloteria. Default value is `not-surviving`. The purpose of these values is to explain, in a machine-actionable way, whether the seal's matrix is available in physical form (in the rare case that the boulloterion which created the seal being published has survived) or reconstructed, through the presence of parallel specimens. 
+
+### Example 1
+**`<rs type="matrix" subtype="not-surviving">`**
+`<idno type="SigiDoc"/>`
+`<idno type="PBW"/>`
+`</rs>`
+
+### Example 2
+**`<rs type="matrix" subtype="surviving">`**
+`<idno type="SigiDoc"/>`
+`<idno type="PBW" ana="http://pbw2016.kdl.kcl.ac.uk/boulloterion/1922/">1922</idno>`
+`</rs>`
+
 | Values                      | Description                                                                                   |
 |------------------------------------|-----------------------------------------------------------------------------------------------|
 | surviving                          | Matrix is surviving.                                                                           |
 | not-surviving                      | Matrix is not surviving.                                                                       |
 
-## Textpart
-| Values                      | Description                                                                                   |
-|------------------------------------|-----------------------------------------------------------------------------------------------|
-| label                              | Text part consists of a label (e.g., ὁ ἅγιος Γεώργιος, ἡ Μαχαιρωθεῖσα etc.).                    |
-| sigla                              | Text part consists of a sigla (e.g., Μήτηρ Θεοῡ).                                              |
-| face                               | Text part consists of a legend, usually linear                                                                                              |
-
 ## Bibliography
+
+The following values belong to the `@subtype` attribute, which is a mandatory attribute of the `<div type="bibliography">` element. The purpose of these values is to explain, in a machine-actionable way, the type of bibliographic references we are referring to.
+
+### Example
+**`<div type="bibliography" subtype="discussion">`**
+`<p> `
+`<bibl>`
+`<ptr target="Seyrig"/>, <citedRange unit="page">p. 143</citedRange>.`
+`</bibl>`
+`</p>`
+`</div>`
+
 | Values                      | Description                                                                                   |
 |------------------------------------|-----------------------------------------------------------------------------------------------|
 | edition                            | Bibliography relating to the edition of the current seal.                                      |
@@ -95,6 +161,21 @@ The following values belong to the `@rend` attribute, which is a mandatory attri
 | discussion                         | Further bibliographic references, without publication, about the current item or its parallels.|
 
 ## Issuer's milieu
+The following values belong to the `@role` attribute, which is a mandatory attribute of the `<person>` element. This element is a child of `<listPerson type="issuer">`. Up to two values are allowed. The purpose of these values is to explain, in a machine-actionable way, the social environment of the seal's issuer as depicted by the seal itself. These value have to be given in accordance to the content of (Seal's category)[#seal's-category].
+
+### Example
+**`<person gender="M" role="aristocracy civil">`**
+`<persName xml:lang="grc">`
+`<forename>Χριστοφόρος</forename>`
+`<surname>Ῥαδηνός</surname>`
+`</persName>`
+`<persName xml:lang="en">`
+`<forename>Christophoros</forename>`
+`<surname>Radenos</surname>`
+`</persName>`
+`...`
+`</person>`
+
 | Values                      | Description                                                                                   |
 |------------------------------------|-----------------------------------------------------------------------------------------------|
 | imperial                           | For rulers only (not the imperial family).                                                     |
@@ -107,3 +188,6 @@ The following values belong to the `@rend` attribute, which is a mandatory attri
 | corporate                          | For institutions of different nature; not for “category”, where the choice will depend on the nature of the institution. |
 | private                            | Without dignities or offices in the State or the Church, or in case of an anonymous legend, such as Οὗ δῶρόν εἰμι τὰς γραφὰς βλέπων νόει. |
 | undetermined                       | Issuer's milieu cannot be determined.                                                          |
+
+## Gender
+## Prosopographical ID
