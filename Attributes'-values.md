@@ -2,6 +2,8 @@
 
 Below are the **values of the attributes** as defined in the **SigiDoc schema**. Enforcing **consistency** through a set of rules defined in the schema for the edition of seals in SigiDoc is crucial because it ensures **uniformity in data entry and interpretation**. This consistency allows for accurate data analysis, easier collaboration among scholars, and the **reliable sharing of information across digital platforms**, which is essential for the integrity of historical research and Digital Humanities projects. When using an XML editor such as Oxygen, these values will be displayed automatically in a drop-down menu if the files are associated with SigiDoc's schema. The latest RNG version of the schema can be found at this link: https://sigidoc.github.io/Schema/schema/latest/sigidoc.rng.
 
+# Seal's metadata
+
 ## Dating criteria
 
 The following values belong to the `@evidence` attribute, which is a mandatory attribute of the `origDate` element. Multiple values are allowed. The purpose of these values is to explain, in a machine-actionable way, the criteria by which a seal has been dated.
@@ -65,10 +67,32 @@ The following values belong to the `@rend` attribute, which is a mandatory attri
 | torn-channel                       | Channel is torn.                                                                               |
 | chipped                            | Seal is chipped.                                                                               |
 
+## Matrix
+
+The following values belong to the `@subtype` attribute, which is a mandatory attribute of the `<rs type="matrix">` element. This element is a child of  `<layout n="whole">`, referring to the matrix of the whole seal, and can be child of `<layout n="r">` and `<layout n="v">` in the case of assembled boulloteria. Default value is `not-surviving`. The purpose of these values is to explain, in a machine-actionable way, whether the seal's matrix is available in physical form (in the rare case that the boulloterion which created the seal being published has survived) or reconstructed, through the presence of parallel specimens. 
+
+### Example 1
+**`<rs type="matrix" subtype="not-surviving">`**
+`<idno type="SigiDoc"/>`
+`<idno type="PBW"/>`
+`</rs>`
+
+### Example 2
+**`<rs type="matrix" subtype="surviving">`**
+`<idno type="SigiDoc"/>`
+`<idno type="PBW" ana="http://pbw2016.kdl.kcl.ac.uk/boulloterion/1922/">1922</idno>`
+`</rs>`
+
+| Values                      | Description                                                                                   |
+|------------------------------------|-----------------------------------------------------------------------------------------------|
+| surviving                          | Matrix is surviving.                                                                           |
+| not-surviving                      | Matrix is not surviving.                                                                       |
+
+# Edition
+
 ## Textpart
 
 The following values belong to the `@subtype` attribute, which is a mandatory attribute of the `div type="textpart"` element. This element is a child of both `<div type="edition" subtype="editorial">` and `<div type="edition" subtype="diplomatic">`. Only one value is allowed. Therefore, if a seal has, for example, an iconography with a label in a column (`@subtype="label"`) and a circular legend (`@subtype="face"`), the entire `div type="textpart"` element must be repeated. The purpose of these values is to explain, in a machine-actionable way, the form and position of the text on the seal. This attribute is closely linked to the `@rend` attribute, which describes the text layout. See [Inscription layout](#inscription-layout).
-
 
 ### Example
 
@@ -120,27 +144,6 @@ The following values belong to the `@rend` attribute, which is a mandatory attri
 | monogram-other | Inscription is a monogram, but neither a cruciform nor a block monogram. Only possible `@subtype` value is `face`.                                                                    |
 | undetermined | An inscription is there, but it cannot be discerned what kind. Possible `@subtype` values are `label`, `sigla`, and `face`.                                                                      |
 
-## Matrix
-
-The following values belong to the `@subtype` attribute, which is a mandatory attribute of the `<rs type="matrix">` element. This element is a child of  `<layout n="whole">`, referring to the matrix of the whole seal, and can be child of `<layout n="r">` and `<layout n="v">` in the case of assembled boulloteria. Default value is `not-surviving`. The purpose of these values is to explain, in a machine-actionable way, whether the seal's matrix is available in physical form (in the rare case that the boulloterion which created the seal being published has survived) or reconstructed, through the presence of parallel specimens. 
-
-### Example 1
-**`<rs type="matrix" subtype="not-surviving">`**
-`<idno type="SigiDoc"/>`
-`<idno type="PBW"/>`
-`</rs>`
-
-### Example 2
-**`<rs type="matrix" subtype="surviving">`**
-`<idno type="SigiDoc"/>`
-`<idno type="PBW" ana="http://pbw2016.kdl.kcl.ac.uk/boulloterion/1922/">1922</idno>`
-`</rs>`
-
-| Values                      | Description                                                                                   |
-|------------------------------------|-----------------------------------------------------------------------------------------------|
-| surviving                          | Matrix is surviving.                                                                           |
-| not-surviving                      | Matrix is not surviving.                                                                       |
-
 ## Bibliography
 
 The following values belong to the `@subtype` attribute, which is a mandatory attribute of the `<div type="bibliography">` element. The purpose of these values is to explain, in a machine-actionable way, the type of bibliographic references we are referring to.
@@ -159,6 +162,8 @@ The following values belong to the `@subtype` attribute, which is a mandatory at
 | edition                            | Bibliography relating to the edition of the current seal.                                      |
 | parallels                          | Bibliography relating to the edition of the parallels of the current seal.                     |
 | discussion                         | Further bibliographic references, without publication, about the current item or its parallels.|
+
+# Persons
 
 ## Issuer's milieu
 The following values belong to the `@role` attribute, which is a mandatory attribute of the `<person>` element. This element is a child of `<listPerson type="issuer">`. Up to two values are allowed. The purpose of these values is to explain, in a machine-actionable way, the social environment of the seal's issuer as depicted by the seal itself. These value have to be given in accordance to the content of (Seal's category)[#seal's-category].
