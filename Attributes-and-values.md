@@ -20,7 +20,8 @@ The following values belong to the `@evidence` attribute, which is a mandatory a
 
 ### Example 2
 ```xml
-<origDate type="analysis" notBefore="1067" notAfter="1100" evidence="epigraphy historical-context onomastics prosopography titulature" cert="high" resp="#MCP #JCC">
+<origDate type="analysis" notBefore="1067" notAfter="1100" evidence="epigraphy historical-context 
+onomastics prosopography titulature" cert="high" resp="#MCP #JCC">
   <seg xml:lang="en">Last third of the 11th century</seg>
   <seg xml:lang="fr">Dernier tiers du XIe siècle</seg>
 </origDate>
