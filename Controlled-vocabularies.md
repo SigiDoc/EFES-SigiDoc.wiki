@@ -7,11 +7,13 @@ Controlled vocabularies are essential tools designed to ensure **consistency** a
 ## Object type
 The elements from the following controlled vocabulary should be used in: 
 
-> `<objectType>`
-> `<term>`
-> **`<seg xml:lang="en">Seal</seg>`**
-> `</term>`
-> `</objectType>`
+```ruby
+<objectType>
+   <term>
+      <seg xml:lang="en">Seal</seg>
+   </term>
+</objectType>
+```
 
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
@@ -23,9 +25,11 @@ The elements from the following controlled vocabulary should be used in:
 ## Medium
 The elements from the following controlled vocabulary should be used in: 
 
-> `<objectType>`
->**`<interp type="workType" xml:lang="en">Original impression</interp>`**
-> `</objectType>`
+```ruby
+<objectType>
+   <interp type="workType" xml:lang="en">Original impression</interp>
+</objectType>
+```
 
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
@@ -37,9 +41,11 @@ The elements from the following controlled vocabulary should be used in:
 ## Material
 The elements from the following controlled vocabulary should be used in: 
 
-> `<material>`
-> **`<seg xml:lang="en">Lead</seg>`**
-> `</material>`
+```ruby
+<material>
+   <seg xml:lang="en">Lead</seg>
+</material>
+```
 
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
@@ -53,9 +59,11 @@ The elements from the following controlled vocabulary should be used in:
 ## Execution
 The elements from the following controlled vocabulary should be used in: 
 
-> `<rs type="execution">`
-> **`<seg xml:lang="en">Struck</seg>`**
-> `</rs>`
+```ruby
+<rs type="execution">
+   <seg xml:lang="en">Struck</seg>
+</rs>
+```
 
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |                              
@@ -67,9 +75,11 @@ The elements from the following controlled vocabulary should be used in:
 ## Shape
 The elements from the following controlled vocabulary should be used in: 
 
-> `<rs type="shape">`
-> **`<seg xml:lang="en">Round</seg>`**
-> `</rs>`
+```ruby
+<rs type="shape">
+   <seg xml:lang="en">Round</seg>
+</rs>
+```
 
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
@@ -81,11 +91,13 @@ The elements from the following controlled vocabulary should be used in:
 ## Seal's category
 The elements from the following controlled vocabulary should be used in: 
 
-> `<msContents>`
->   `<summary n="whole">`
->     **`<seg xml:lang="en">Private seals</seg>`**
->   `</summary>`
-> `</msContents>`
+```ruby
+<msContents>
+   <summary n="whole">
+      <seg xml:lang="en">Private seals</seg>
+   </summary>
+</msContents>
+```
 
 These elements have to be given in accordance to the values of [Issuer's milieu](https://github.com/SigiDoc/EFES-SigiDoc/wiki/Attributes-and-values#issuers-milieu).
 
@@ -102,11 +114,13 @@ These elements have to be given in accordance to the values of [Issuer's milieu]
 ## Layout - not visualised, for indexing only
 The elements from the following controlled vocabulary should be used in: 
 
-> `<layoutDesc>`
-> `<layout n="r">` _or_ `<layout n="r">`
-> **`<p xml:lang="en">Iconography, linear legend of 4 lines.</p>`**
-> `</layout>`
-> `</layoutDesc>`
+```ruby
+<layoutDesc>
+   <layout n="r">
+      <p xml:lang="en">Iconography, linear legend of 4 lines.</p>
+   </layout>
+</layoutDesc>
+```
 
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
@@ -126,9 +140,11 @@ The elements from the following controlled vocabulary should be used in:
 ## Edition type - Not visualised, for indexing only
 The elements from the following controlled vocabulary should be used in: 
 
-> `<edition>`
-> **`<seg xml:lang="en">Digital enhancement</seg>`**
-> `</edition>`
+```ruby
+<edition>
+   <seg xml:lang="en">Digital enhancement</seg>
+</edition>
+```
 
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
