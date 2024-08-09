@@ -1,5 +1,3 @@
-# Ensuring Consistency in SigiDoc through Schema-Defined Attribute Values
-
 Below are the **values of the attributes** as defined in the **SigiDoc schema**. Enforcing **consistency** through a set of rules defined in the schema for the edition of seals in SigiDoc is crucial because it ensures **uniformity in data entry and interpretation**. This consistency allows for accurate data analysis, easier collaboration among scholars, and the **reliable sharing of information across digital platforms**, which is essential for the integrity of historical research and Digital Humanities projects. When using an XML editor such as Oxygen, these values will be displayed automatically in a drop-down menu if the files are associated with SigiDoc's schema. The latest RNG version of the schema can be found at this link: https://sigidoc.github.io/Schema/schema/latest/sigidoc.rng.
 
 # Seal's metadata
