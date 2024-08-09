@@ -1,4 +1,22 @@
+# Ensuring Consistency in SigiDoc through Schema-Defined Attribute Values
+
+Below are the **values of the attributes** as defined in the **SigiDoc schema**. Enforcing **consistency** through a set of rules defined in the schema for the edition of seals in SigiDoc is crucial because it ensures **uniformity in data entry and interpretation**. This consistency allows for accurate data analysis, easier collaboration among scholars, and the **reliable sharing of information across digital platforms**, which is essential for the integrity of historical research and Digital Humanities projects. When using an XML editor such as Oxygen, these values will be displayed automatically in a drop-down menu if the files are associated with SigiDoc's schema. The latest RNG version of the schema can be found at this link: https://sigidoc.github.io/Schema/schema/latest/sigidoc.rng.
+
 ## Dating criteria
+
+The following values belong to the `@evidence` attribute, which is a mandatory attribute of the `origDate` element. Multiple values are allowed.
+
+### Example 1
+`<origDate type="analysis" when="1192" evidence="epigraphy historical-context" cert="high" resp="#MCP">`
+`<seg xml:lang="en">1192 CE</seg>`
+`<seg xml:lang="fr">1192</seg>`
+`</origDate>`
+
+### Example 2
+`<origDate type="analysis" notBefore="1067" notAfter="1100" evidence="epigraphy historical-context onomastics prosopography titulature" cert="high" resp="#MCP #JCC">`
+`<seg xml:lang="en">Last third of the 11th century</seg>`
+`<seg xml:lang="fr">Dernier tiers du XIe siècle</seg>`
+`</origDate>`
 
 | Values                      | Description                                                                                   |
 |------------------------------------|-----------------------------------------------------------------------------------------------|
@@ -20,6 +38,14 @@
 | monogram-type                      | Seal dated according to the type of monogram.                                                  |
 
 ## Condition
+
+The following values belong to the `@rend` attribute, which is a mandatory attribute of the `condition` element. Multiple values are allowed.
+
+### Example 1
+`<condition rend="well-preserved well-struck chipped">`
+`<p xml:lang="en">The seal is well preserved and well struck; slightly chipped at the channel opening.</p>`
+`<p xml:lang="fr">Le sceau est bien conservé et bien frappé; légèrement légèrement échancré aux orifices du canal.</p>`
+`</condition>`
 
 | Values                      | Description                                                                                   |
 |------------------------------------|-----------------------------------------------------------------------------------------------|
