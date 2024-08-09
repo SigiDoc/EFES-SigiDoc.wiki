@@ -6,7 +6,7 @@ Below are the **values of the attributes** as defined in the **SigiDoc schema**.
 
 ## Dating criteria
 
-The following values belong to the `@evidence` attribute, which is a mandatory attribute of the `origDate` element. Multiple values are allowed. The purpose of these values is to explain, in a machine-actionable way, the criteria by which a seal has been dated.
+The following values belong to the `@evidence` attribute, which is a mandatory attribute of the `<rigDate>` element. Multiple values are allowed. The purpose of these values is to explain, in a machine-actionable way, the criteria by which a seal has been dated.
 
 ### Example 1
 `<origDate type="analysis" when="1192" evidence="epigraphy historical-context" cert="high" resp="#MCP">`
@@ -41,7 +41,7 @@ The following values belong to the `@evidence` attribute, which is a mandatory a
 
 ## Condition
 
-The following values belong to the `@rend` attribute, which is a mandatory attribute of the `condition` element. Multiple values are allowed. The purpose of these values is to explain, in a machine-actionable way, the state of preservation of the seal, which can be described with more detailed and multilingual prose in the following `<p>` element.
+The following values belong to the `@rend` attribute, which is a mandatory attribute of the `<condition>` element. Multiple values are allowed. The purpose of these values is to explain, in a machine-actionable way, the state of preservation of the seal, which can be described with more detailed and multilingual prose in the following `<p>` element.
 
 ### Example
 **`<condition rend="well-preserved well-struck chipped">`**
