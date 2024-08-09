@@ -164,7 +164,7 @@ The following values belong to the `@subtype` attribute, which is a mandatory at
 # Persons
 
 ## Issuer's milieu
-The following values belong to the `@role` attribute, which is a mandatory attribute of the `<person>` element. This element is a child of `<listPerson type="issuer">`. Up to two values are allowed. The purpose of these values is to explain, in a machine-actionable way, the social environment of the seal's issuer as depicted by the seal itself. These value have to be given in accordance to the content of (Seal's category)[#seal's-category].
+The following values belong to the `@role` attribute, which is a mandatory attribute of the `<person>` element. This element is a child of `<listPerson type="issuer">`. Up to two values are allowed. The purpose of these values is to explain, in a machine-actionable way, the social environment of the seal's issuer as depicted by the seal itself. These value have to be given in accordance to the content of [Seal's category](https://github.com/SigiDoc/EFES-SigiDoc/wiki/Controlled-vocabularies#seals-category).
 
 ### Example
 **`<person gender="M" role="aristocracy civil">`**
