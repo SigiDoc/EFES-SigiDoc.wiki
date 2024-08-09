@@ -15,8 +15,8 @@ The elements from the following controlled vocabulary should be used in:
 </objectType>
 ```
 
-| ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
-| ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
+| English                            | Deutsch                            | Italiano                           | Français                              | Български                           | Ελληνικά                                               |
+| :---------------------------------- | :------------------------------------ | :---------------------------------- | :------------------------------------- | :----------------------------------- | :------------------------------------------------------ |
 | Seal                               | Siegel                               | Sigillo                            | Sceau                                 | Печат                               | Μολυβδόβουλλο                                          |
 | Weight                             | Gewicht                              | Peso                               | Poids                                 | Тежест                              | Βάρος (γρ.)                                            |
 | Bread stamp                        | Brotstempel                          | Stampo per pane                    | Moule à pain                          | Печат за хляб                       | Σφραγίδα άρτου
@@ -31,8 +31,8 @@ The elements from the following controlled vocabulary should be used in:
 </objectType>
 ```
 
-| ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
-| ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
+| English                            | Deutsch                            | Italiano                           | Français                              | Български                           | Ελληνικά                                               |
+| :---------------------------------- | :------------------------------------ | :---------------------------------- | :------------------------------------- | :----------------------------------- | :------------------------------------------------------ |
 | Original impression                | Origineller Siegelabdruck            | Impronta originale                 | Empreinte originale                   | Оригинален отпечатък                | Αρχική αποτύπωση                                       |
 | Modern impression                  | Moderner Siegelabdruck               | Impronta moderna                   | Empreinte moderne                     | Съвременен отпечатък                | Σύγχρονη αποτύπωση                                     |
 | Bidimensional representation       | Zweidimensionale Darstellung         | Rappresentazione bidimensionale    | Représentation bidimensionnelle       | Двуизмерно изображение              | Δισδιάστατη αναπαράσταση                               |
@@ -47,8 +47,8 @@ The elements from the following controlled vocabulary should be used in:
 </material>
 ```
 
-| ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
-| ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
+| English                            | Deutsch                            | Italiano                           | Français                              | Български                           | Ελληνικά                                               |
+| :---------------------------------- | :------------------------------------ | :---------------------------------- | :------------------------------------- | :----------------------------------- | :------------------------------------------------------ |
 | Lead                               | Blei                                 | Piombo                             | Plomb                                 | Олово                               | Μόλυβδος                                               |
 | Gold                               | Gold                                 | Oro                                | Or                                    | Злато                               | Χρυσός                                                 |
 | Silver                             | Silber                               | Argento                            | Argent                                | Сребро                              | Άργυρος                                                |
@@ -65,8 +65,8 @@ The elements from the following controlled vocabulary should be used in:
 </rs>
 ```
 
-| ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
-| ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |                              
+| English                            | Deutsch                            | Italiano                           | Français                              | Български                           | Ελληνικά                                               |
+| :---------------------------------- | :------------------------------------ | :---------------------------------- | :------------------------------------- | :----------------------------------- | :------------------------------------------------------ |                              
 | Struck                             | Geprägt                                      | Battuto                            | Frappé                                | Отсечен                             | Παιστό                                                 |
 | Cast                               | Gegossen                                       | Fuso                               | Fondu                                 | Изработен чрез отливане             | καλούπι για χύτευση (χυτό)                             |
 | Printed                            | Gedruckt                                     | Stampato                           | Imprimé                               | Отпечатан                           | Αποτυπωμένο                                            |
@@ -81,8 +81,8 @@ The elements from the following controlled vocabulary should be used in:
 </rs>
 ```
 
-| ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
-| ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
+| English                            | Deutsch                            | Italiano                           | Français                              | Български                           | Ελληνικά                                               |
+| :---------------------------------- | :------------------------------------ | :---------------------------------- | :------------------------------------- | :----------------------------------- | :------------------------------------------------------ |
 | Round                              | Rund                                 | Rotonda                            | Ronde                                 | Кръгъл                              | Σφαιρικό                                               |
 | Rectangular                        | Viereckig                            | Rettangolare                       | Rectangulaire                         | Правоъгълен                         | Ορθογώνιο                                              |
 | Polygon                            | Polygonal                            | Poligonale                         | Polygonale                            | Многоъгълен                         | Πολύγωνο                                               |
@@ -101,8 +101,8 @@ The elements from the following controlled vocabulary should be used in:
 
 These elements have to be given in accordance to the values of [Issuer's milieu](https://github.com/SigiDoc/EFES-SigiDoc/wiki/Attributes-and-values#issuers-milieu).
 
-| ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
-| ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
+| English                            | Deutsch                            | Italiano                           | Français                              | Български                           | Ελληνικά                                               |
+| :---------------------------------- | :------------------------------------ | :---------------------------------- | :------------------------------------- | :----------------------------------- | :------------------------------------------------------ |
 | Imperial                           | Kaiserlich                           | Imperiale                          | Impériale                             | Императорски                        | Μολυβδόβουλλα αυτοκρατόρων                             |
 | Central administration             | Zentralverwaltung                    | Amministrazione centrale           | Administration centrale               | Централна администрация             | Μολυβδόβουλλα αξιωματούχων της κεντρικής διοίκησης     |
 | Provincial administration          | Provinzialverwaltug                  | Amministrazione provinciale        | Administration provinciale            | Провинциална администрация          | Μολυβδόβουλλα αξιωματούχων της περιφερειακής διοίκησης |
@@ -122,8 +122,8 @@ The elements from the following controlled vocabulary should be used in:
 </layoutDesc>
 ```
 
-| ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
-| ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
+| English                            | Deutsch                            | Italiano                           | Français                              | Български                           | Ελληνικά                                               |
+| :---------------------------------- | :------------------------------------ | :---------------------------------- | :------------------------------------- | :----------------------------------- | :------------------------------------------------------ |
 | Linear legend of **NUMBER** lines      | Lineare Legende auf **ZAHL** Zeilen      | Legenda lineare su **NUMERO** righe    | Légende linéaire sur **NUMERO** lignes    | Линеен надпис в **БРОЙ** редове         | Οριζόντια επιγραφή **ΑΡΙΘΜΟ** στίχων                     |
 | Circular legend of **NUMBER** lines    | Umlaufende Legende auf **ZAHL** Zeilen   | Legenda circolare su **NUMERO** righe  | Légende circulaire sur **NUMERO** lignes  | Кръгов надпис в **БРОЙ** редове         | Κυκλοτερή επιγραφή **ΑΡΙΘΜΟ** στίχων                     |
 | Legend of **NUMBER** columns           | Legende auf **ZAHL** Kolumnen            | Legenda su **NUMERO** colonne          | Légende sur **NUMERO** colonnes           | Надпис в **БРОЙ** колони                | Κάθετη Επιγραφή **ΑΡΙΘΜΟ** στίχων                        |
@@ -146,7 +146,7 @@ The elements from the following controlled vocabulary should be used in:
 </edition>
 ```
 
-| ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
-| ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
+| English                            | Deutsch                            | Italiano                           | Français                              | Български                           | Ελληνικά                                               |
+| :---------------------------------- | :------------------------------------ | :---------------------------------- | :------------------------------------- | :----------------------------------- | :------------------------------------------------------ |
 | Born digital                       | Born digital                         | Nativa digitale                    | Digitale originelle                   | Born digital                        | Born digital                                           |
 | Digital enhancement                | Verbesserte digitale Edition         | Miglioramento digitale             | Amélioration digitale                 | Дигитално подобрение                | Ψηφιακή βελτίωση-αναβάθμιση                            |
