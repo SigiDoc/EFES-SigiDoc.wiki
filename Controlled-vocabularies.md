@@ -87,6 +87,8 @@ The elements from the following controlled vocabulary should be used in:
 >   `</summary>`
 > `</msContents>`
 
+These elements have to be given in accordance to the values of [Issuer's milieu](https://github.com/SigiDoc/EFES-SigiDoc/wiki/Attributes-and-values#issuers-milieu).
+
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
 | ---------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------------------------------ |
 | Imperial                           | Kaiserlich                           | Imperiale                          | Impériale                             | Императорски                        | Μολυβδόβουλλα αυτοκρατόρων                             |
@@ -101,8 +103,8 @@ The elements from the following controlled vocabulary should be used in:
 The elements from the following controlled vocabulary should be used in: 
 
 > `<layoutDesc>`
-> `<layout n="r">` _or _`<layout n="r">`
-> `**<p xml:lang="en">Iconography, linear legend of 4 lines.</p>**`
+> `<layout n="r">` _or_ `<layout n="r">`
+> **`<p xml:lang="en">Iconography, linear legend of 4 lines.</p>`**
 > `</layout>`
 > `</layoutDesc>`
 
@@ -125,7 +127,7 @@ The elements from the following controlled vocabulary should be used in:
 The elements from the following controlled vocabulary should be used in: 
 
 > `<edition>`
-> `**<seg xml:lang="en">Digital enhancement</seg>**`
+> **`<seg xml:lang="en">Digital enhancement</seg>`**
 > `</edition>`
 
 | ENGLISH                            | DEUTSCH                              | ITALIANO                           | FRANÇAIS                              | БЪЛГАРСКИ                           | ΕΛΛΗΝΙΚΑ                                               |
